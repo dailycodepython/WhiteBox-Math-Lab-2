@@ -47,11 +47,13 @@ with quantile knots and $L_{2}\$ curvature regularization.
 2. RKHS Matérn Kernel Model (src/hilbert_kernels.py)
 
 • Mathematical Hypothesis: Data lies on a once-differentiable manifold in a Reproducing Kernel Hilbert Space governed by a Matérn $(\nu = 1.5\)$ kernel, capturing multi-feature interactions missed by additive splines.
+
 • Scalability & Uncertainty: Uses Nyström landmark projection $(O(N \cdot m^2)\)$ and provides analytical epistemic uncertainty (get_epistemic_uncertainty(X) = unexplained Hilbert norm $1 - \Vert{}P_{\mathcal{M}}\phi(x)\Vert{}^2\$.
 
 3. Anisotropic Diffusion Maps (src/diffusion_geometry.py)
 
 • Mathematical Hypothesis: Intrinsic data geometry is governed by slow eigenmodes of a density-normalized Fokker-Planck Markov random walk $alpha = 0.5\$, filtering out sampling density distortions and high-frequency feature noise.
+
 • Diagnostics: Computes the spectral gap $(\lambda_1 - \lambda_2\)$ to quantify cluster separability and scales to $10^6+\$ rows via batched Nyström out-of-sample extension.
 
 
