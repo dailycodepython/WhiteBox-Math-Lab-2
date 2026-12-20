@@ -54,7 +54,7 @@ with quantile knots and $L_{2}\$ curvature regularization.
 
 • Mathematical Hypothesis: Intrinsic data geometry is governed by slow eigenmodes of a density-normalized Fokker-Planck Markov random walk $alpha = 0.5\$, filtering out sampling density distortions and high-frequency feature noise.
 
-• Diagnostics: Computes the spectral gap $(\lambda_1 - \lambda_2\)$ to quantify cluster separability and scales to $10^6+\$ rows via batched Nyström out-of-sample extension.
+• Diagnostics: Computes the spectral gap $lambda_1 - \lambda_2\$ to quantify cluster separability and scales to $10^6+\$ rows via batched Nyström out-of-sample extension.
 
 
 
