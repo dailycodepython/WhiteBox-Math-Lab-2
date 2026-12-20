@@ -16,8 +16,8 @@ Comparing models solely by a single CV score hides overfitting and metric artifa
 
 Repository Architecture
 
-Показать код
-Скачать диаграмму в формате SVG
+<img width="802" height="257" alt="image" src="https://github.com/user-attachments/assets/2f7046cd-4d01-4fc1-8591-fc70de9052df" />
+
 
 Implemented White-Box Cores
 
