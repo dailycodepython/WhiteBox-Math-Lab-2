@@ -1,5 +1,5 @@
 # WhiteBox-Math-Lab-2
-WhiteBox-Math-Lab-2
+
 
 Functional, Kernel & Diffusion White-Box Models for Tabular Data.
 Math over brute compute. Zero black-box gradient boosters. Grounded in George Pólya's Plausible Reasoning.
